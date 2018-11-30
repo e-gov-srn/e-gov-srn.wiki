@@ -6,4 +6,4 @@ A secretaria oferece o atendimento e suporte a mulher vítima de violência (fí
 Oferece atendimento psicossocial, serviços de saúde em caso de violência física e violência sexual (corpo de delito)
 Realiza campanhas educativas em relação a saúde feminina e de combate a violência e também ministra palestras voltadas ao empoderamento feminino trabalhando a auto-estima e a emancipação financeira e social da mulher, debatendo sobre os seus diretos.
 
-Além de trabalhar com o **crass** na capacitação profissional de mulheres de baixa renda (geralmente beneficiárias do bolsa família).
+Além de trabalhar com o [CRASS](https://github.com/e-gov-srn/e-gov-srn/wiki/CRASS) na capacitação profissional de mulheres de baixa renda (geralmente beneficiárias do bolsa família).
