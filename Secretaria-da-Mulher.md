@@ -1,4 +1,4 @@
-# A [secretaria da mulher](https://bit.ly/2FEmSDc) tem como principal objetivo a emancipação feminina
+A secretaria da mulher tem como principal objetivo a emancipação feminina
 
 Na cidade de São Raimundo Nonato está localizada na R. Dr. Abílio Costa (Praça do Gavião) no mesmo prédio da **_semtas_**
 
